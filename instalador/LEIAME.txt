@@ -1,0 +1,55 @@
+﻿CHARLIE MURDER - TRADUÇÃO PT-BR v1.0
+===================================
+
+Tradução PT-BR: Flash21
+Apoie o tradutor (opcional): https://livepix.gg/flash21
+Arquivos da tradução: https://github.com/Flash2021/CharlieMurder-PTBR
+
+Jogo original: Charlie Murder, da Ska Studios (versão Steam).
+
+O QUE É INSTALADO
+Todos os textos do jogo em português: falas da história e dos
+personagens, e-mails, os posts dos fãs no Squ.iddl.us, itens, roupas,
+armas, habilidades, tatuagens, lojas, mapa, menus, opções, controles,
+tutoriais, avisos e conquistas. Também as imagens com texto que fazem
+parte da história: as faixas das lutas (LIBERADO, BORA?, BRIGA! e
+OBLITERADOS!), a pichação CHARLIE / CULPADO nas paredes das fases e os
+painéis do final, refeitos com as letras do próprio jogo.
+
+Esta tradução substitui o português antigo que vinha com o jogo.
+Foi feita a partir do inglês, o idioma original, sem cortes nem
+suavizações: os palavrões e a violência continuam lá.
+
+Continuam no original: o logotipo, os créditos, as placas e cartazes
+do cenário e o que a Steam mostra fora do jogo. As imagens traduzidas
+não têm versão por idioma: aparecem em português mesmo se o jogo for
+aberto em outro idioma.
+
+O jogo salvo e as conquistas da Steam não são afetados.
+
+COMO ESCOLHER O PORTUGUÊS
+O jogo usa o idioma do Windows: com o Windows em português, ele já abre
+em português. Com o Windows em outro idioma, na Steam clique com o
+botão direito no jogo > Propriedades > Opções de inicialização e
+escreva:
+   -lang pt
+
+COMO INSTALAR
+1. Feche o jogo.
+2. Execute o instalador. Ele procura o jogo sozinho; confira o caminho
+   do "CharlieMurder.exe" (ou clique em Procurar e selecione o
+   executável na pasta do jogo) e clique em Avançar.
+3. Abra o jogo pela Steam.
+
+O instalador confere se os arquivos do jogo são da versão esperada
+antes de mexer em qualquer coisa. Ele guarda uma cópia dos arquivos
+originais (cerca de 4 MB) para poder desinstalar.
+
+COMO DESINSTALAR
+Painel de Controle > Programas > "Charlie Murder - Tradução PT-BR".
+Os arquivos do jogo voltam a ser os originais.
+
+SE A STEAM ATUALIZAR O JOGO
+Se a Steam restaurar os arquivos, basta executar o instalador de novo.
+Se ele disser que um arquivo não é da versão esperada, o jogo recebeu
+uma atualização e a tradução precisa ser ajustada.

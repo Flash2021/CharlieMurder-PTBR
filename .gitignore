@@ -1,0 +1,14 @@
+backup/
+backup_jogo/
+backup_save/
+saida/
+saida_antiga/
+analise/
+original/
+dump/
+venv/
+teste/
+teste_inst/
+instalador/arquivos/
+instalador/saida/
+__pycache__/
